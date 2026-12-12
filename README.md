@@ -7,6 +7,42 @@ This is a fork of [/carbonfet/dactyl-manuform](https://github.com/carbonfet/dact
 I modified /src/dactyl_keyboard/dactyl.clj to produce a slightly modified thumb cluster and to produce fewer .scad files. These .scad files didn't 
 play too well with my slicer when rendered and then exported as .stl using OpenSCAD, which is likely a result of my lack of knowledge in terms of clojure. I used Prusaslicer to remove the bottom 1mm of the left and right models which seemed to remedy the problem. These were then exported as .stl files and are found in the /stl directory. I also modelled a different controller board holder using SolidWorks to accomodate the specific parts that I was able to obtain, which was exported as .stl and is also stored in the /stl directory. 
 
+## My Build
+
+<p align="center">
+  <img src="images/01-finished-keyboard.jpg" alt="The finished Dactyl Manuform: both halves with dark grey keycaps" width="95%">
+</p>
+<p align="center"><em>The finished keyboard: both halves assembled, with keycaps fitted.</em></p>
+
+Here is how it came together, step by step:
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/02-printed-cases.jpg" alt="Both 3D-printed case halves, empty"></td>
+    <td width="50%"><img src="images/03-switches.jpg" alt="A tray of black mechanical key switches"></td>
+  </tr>
+  <tr>
+    <td><b>1. Printed cases.</b> Both halves printed in black from the models in <code>/stl</code>, with the curved key wells and the thumb clusters.</td>
+    <td><b>2. Switches.</b> The mechanical switches, ready to be pressed into the plate cutouts.</td>
+  </tr>
+  <tr>
+    <td><img src="images/04-column-wiring.jpg" alt="Inside one half: switches installed, with diodes and column wires soldered"></td>
+    <td><img src="images/05-controller.jpg" alt="The controller board and TRRS jack in the printed holder, with a rainbow ribbon cable"></td>
+  </tr>
+  <tr>
+    <td><b>3. Hand wiring.</b> Switches installed, a diode on every key for the rows, and coloured wires for the columns.</td>
+    <td><b>4. Controller.</b> The controller board and TRRS jack in the printed holder, wired up with ribbon cable.</td>
+  </tr>
+  <tr>
+    <td><img src="images/06-full-wiring.jpg" alt="One half fully wired, with the controller holder mounted on the back wall"></td>
+    <td><img src="images/07-bottom-plates.jpg" alt="Both halves closed with black bottom plates"></td>
+  </tr>
+  <tr>
+    <td><b>5. Fully wired.</b> Every row and column runs to the controller, and the holder sits in its cutout in the back wall.</td>
+    <td><b>6. Bottom plates.</b> Both halves closed up with the bottom plates screwed on.</td>
+  </tr>
+</table>
+
 ## Features
 
 - The use of sidenubs can be disabled. Sidenub should be disabled if you use Kailh, and Outemu. If you use Cherry MX, Gateron or Zealios switches, you can enable the sidenubs.
